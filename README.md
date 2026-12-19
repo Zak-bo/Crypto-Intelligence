@@ -46,6 +46,12 @@ The report is designed to help developers and automated agents inspect wallet ac
 
 For exact parameters, response fields, and payment requirements, use the live [API specification](https://crypto-intelligence-x402.zakery585.workers.dev/openapi.json).
 
+## Documentation
+
+- [Base Wallet Intelligence API](docs/base-wallet-intelligence.md) — paid Base wallet reports, pricing, parameters, and integration starting points.
+- [Free Ethereum Wallet Checker](docs/ethereum-wallet-checker.md) — what the free checker returns and its limitations.
+- [x402 Pay-Per-Request API](docs/x402-pay-per-request-api.md) — how metered USDC payments work for the wallet intelligence endpoint.
+
 ## Built for
 
 - Developers integrating wallet intelligence into applications
